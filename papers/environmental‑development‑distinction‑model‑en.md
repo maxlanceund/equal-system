@@ -165,6 +165,7 @@ All results of this study are conditional conclusions dependent upon opening‑s
 
 ## 8. References
 [1] Wu Yuanbin, Liu Zhikui, Yin Renchao, et al. Distribution Regularity of Karst Development in Huaihua Basin, Hunan[J]. Carsologica Sinica, 2022, 41(5):759‑772.
+
 [2] Hume, D. A Treatise of Human Nature. Trans. Guan Wenyun. Beijing: The Commercial Press, 1980.
 
 ## 9. Funding Statement
