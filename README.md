@@ -105,6 +105,7 @@
 | [存在主义黑洞](papers/Existential_Black_Hole-cn.md) | [The Existential Black Hole](papers/Existential_Black_Hole-en.md) |
 | [死寂均衡](papers/dead-equilibrium_cn.md) | [Dead Equilibrium](papers/dead-equilibrium_en.md) |
 | [公权力寄生腐蚀模型](papers/Parasitic‑Corrosion‑Model‑cn.md) | [A Model of Parasitic Corruption in Public Power](papers/Parasitic‑Corrosion‑Model‑en.md) |
+| [环境‑发展区分模型](papers/environmental‑development‑distinction‑model‑cn.md) | [Env‑Dev Distinction Model](papers/environmental‑development‑distinction‑model‑en.md) |
 
 <br>
 
@@ -120,6 +121,7 @@
 | [分散性死均衡](papers/dispersed-dead-equilibrium-cn-v1.9.md) | [Dispersed Dead Equilibrium](papers/dispersed-dead-equilibrium-en-v1.9.md) |
 | [实物资产结构性防御](papers/physical-assets-defense-cn.md) | [Physical‑Asset Structural Defense](papers/physical-assets-defense-en.md) |
 | [古典经济与利率](papers/InterestRatesandtheEconomy-cn.md) | [Classical Economics and Interest Rates](papers/InterestRatesandtheEconomy-en.md) |
+
 
 <br>
 
