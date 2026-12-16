@@ -174,6 +174,5 @@ It sketches humanity’s transition trajectory: from *labouring‑to‑survive* 
 
 Removing merely material survival shackles remains insufficient. Deprived of minimal uncoerced deliberation‑time, agents still cannot generate original self‑originated meaning. Only when $`c \to 0`$ and simultaneously $`\tau \ge \tau_{\mathrm{min}}`$ are satisfied, can civilisational directional‑signals orient toward space‑exploration, life‑extension and consciousness‑transcendence.
 
-## Note
-This derivation builds upon the Equal‑System research sequence: Limit Theory of Meaning, Boundary Acceleration, Imperative‑Body. Large‑scale social validation is absent. Full affluent realisation hinges upon controlled nuclear fusion, AI‑automation and space‑resource‑extraction. Its merit lies in furnishing an operable alternative option rather than describing already‑realised reality.
+
 
