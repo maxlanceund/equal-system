@@ -2,7 +2,7 @@
 | :--- | :--- |
 | **Title** | Equal System: A Social Structure Design for the Post‑Scarcity Era |
 | **Author** | Max Lance |
-| **Version** | 1.1 |
+| **Version** | 2.4 |
 | **Date** | 2026‑12‑16 |
 | **License** | CC BY‑NC 4.0 |
 | **Keywords** | Equal System, post‑scarcity, subsistence rights, private property, survival compulsion, Limit Theory of Meaning, exit‑cost$`c`$, deliberation‑window$`\tau`$ |
